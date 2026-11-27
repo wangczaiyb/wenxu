@@ -1,0 +1,46 @@
+{
+  "pdf": {
+    "pages": 1,
+    "page_size_pt": [
+      0.0,
+      0.0,
+      510.2362060546875,
+      287.0079040527344
+    ],
+    "fonts": [
+      {
+        "name": "Helvetica",
+        "embedded_bytes": 0,
+        "used": false
+      },
+      {
+        "name": "AAAAAA+Arial-BoldMT",
+        "embedded_bytes": 48692,
+        "used": true
+      },
+      {
+        "name": "AAAAAA+SimHei",
+        "embedded_bytes": 20344,
+        "used": true
+      }
+    ],
+    "raster_images": 0,
+    "vector_drawings": 22,
+    "text": "A · Representation\nB · Model\nC · Output\n图像与文本\n配对输入样本\n图像编码器\n提取视觉表示\n文本编码器\n提取语言表示\n创新对齐模块\n建立共享表示空间\n检索输出\n返回候选结果\n",
+    "outside_page": [],
+    "poppler_rendered": true
+  },
+  "png": {
+    "size": [
+      2126,
+      1196
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  "svg": {
+    "raster_images": 0
+  }
+}

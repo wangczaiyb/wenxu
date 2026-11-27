@@ -1,0 +1,16 @@
+import {createRequire} from 'node:module';
+import fs from 'node:fs';
+const root=new URL('../..',import.meta.url).pathname.replace(/^\/(\w:)/,'$1');
+const require=createRequire(import.meta.url);
+const {chromium}=require('../../frontend/node_modules/playwright-core');
+const out=decodeURIComponent(root)+'/docs/audit';
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const context=await browser.newContext({viewport:{width:1440,height:900},deviceScaleFactor:1,acceptDownloads:true});
+const cookies=JSON.parse(fs.readFileSync(out+'/runtime/auth.json','utf8'));
+await context.addCookies(Object.entries(cookies).map(([name,value])=>({name,value,url:'http://127.0.0.1:5179'})));
+const page=await context.newPage();
+await page.goto('http://127.0.0.1:5179/diagrams',{waitUntil:'networkidle'});
+console.log(await page.locator('body').innerText());
+fs.mkdirSync(out+'/screenshots',{recursive:true});
+await page.screenshot({path:out+'/screenshots/diagram-initial.png'});
+await browser.close();

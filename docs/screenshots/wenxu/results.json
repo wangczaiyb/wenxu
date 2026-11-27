@@ -1,0 +1,32 @@
+{
+  "homeTitle": "文序｜文档与科研视觉工作台",
+  "registerMobileOverflow": false,
+  "registerTitle": "注册 · 文序",
+  "registeredUrl": "http://localhost:5173/dashboard",
+  "dashboardTitle": "工作台 · 文序",
+  "routerSourceHasSuffix": true,
+  "cookie": {
+    "name": "doculab_token",
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax",
+    "path": "/"
+  },
+  "me": {
+    "success": true,
+    "code": 0,
+    "message": "操作成功",
+    "data": {
+      "id": "21f49ba6b8f74c469d2b4fba46de834c",
+      "username": "wenxu_user_1795756747728",
+      "email": "wenxu.user.1795756747728@test.com",
+      "email_verified": false,
+      "created_at": "2026-11-27T05:19:08.691295"
+    },
+    "request_id": "req_34bbd1578dc0"
+  },
+  "loginTitle": "登录 · 文序",
+  "recoveryDisabled": "忘记密码？（邮件服务未配置）",
+  "reloginUrl": "http://localhost:5173/dashboard",
+  "errors": []
+}

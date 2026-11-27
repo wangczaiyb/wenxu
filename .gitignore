@@ -1,0 +1,62 @@
+# runtime data & logs
+.env
+.env.*
+!.env.example
+!frontend/.env.browser
+!frontend/.env.showcase
+*.db
+*.db-journal
+*.db.before-*
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite3-journal
+*.db-wal
+*.db-shm
+logs/
+logs_*.txt
+storage/
+samples/_smoke*
+
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.pytest_cache/
+
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-browser/
+frontend/dist-showcase/
+*.qoder.site
+
+# generated verification data and private local evidence (keep source/tests/docs)
+**/runtime/
+**/test-tmp/
+**/diagram-test-tmp/
+**/worker-review-*/
+docs/maintenance/
+docs/audit/*.json
+docs/audit/*.log
+docs/remediation/*.json
+docs/remediation/*.log
+docs/model-settings/*.log
+docs/model-settings/browser-results.json
+docs/figure-studio/*.log
+docs/figure-studio/browser-results.json
+docs/figure-studio/protected-files.json
+docs/screenshots/*results*.json
+docs/verification-artifacts/
+docs/publication/*.log
+docs/publication/*results*.json
+*.pid
+*.out
+*.tsbuildinfo
+
+# editors / os
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

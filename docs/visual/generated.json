@@ -1,0 +1,295 @@
+{
+  "charts": [
+    {
+      "key": "bar-nature",
+      "name": "V1.1 柱状图 Nature",
+      "sheet": "月度能耗",
+      "spec": {
+        "chart_type": "bar",
+        "x_field": "月份",
+        "y_fields": [
+          "教学楼",
+          "宿舍区"
+        ],
+        "theme_id": "nature",
+        "width_in": 3.5,
+        "height_in": 2.7,
+        "dpi": 300,
+        "title": "Monthly energy consumption",
+        "x_label": "Month",
+        "y_label": "Energy (kWh)",
+        "error_bars": true,
+        "error_type": "sem",
+        "significance_pairs": [
+          {
+            "group1": "1月",
+            "group2": "6月"
+          }
+        ],
+        "sig_style": "stars",
+        "legend_loc": "above",
+        "legend_ncol": 2
+      },
+      "chartId": "ab24468f62e9454fb6a984d28296ca36"
+    },
+    {
+      "key": "line-biomedical",
+      "name": "V1.1 折线图 Biomedical",
+      "sheet": "时序对比",
+      "spec": {
+        "chart_type": "line",
+        "x_field": "日期",
+        "y_fields": [
+          "实测能耗",
+          "预测能耗"
+        ],
+        "theme_id": "biomedical",
+        "width_in": 7.2,
+        "height_in": 4.2,
+        "dpi": 300,
+        "title": "Measured vs predicted energy",
+        "x_label": "Date",
+        "y_label": "kWh",
+        "legend_loc": "below",
+        "legend_ncol": 2,
+        "x_rotation": 45,
+        "grid_axis": "y"
+      },
+      "chartId": "5672fd22758344df95278c0ea117baf9"
+    },
+    {
+      "key": "scatter-cs",
+      "name": "V1.1 散点图 CS",
+      "sheet": "温度散点",
+      "spec": {
+        "chart_type": "scatter",
+        "x_field": "温度",
+        "y_fields": [
+          "能耗"
+        ],
+        "group_field": "建筑类型",
+        "theme_id": "cs",
+        "width_in": 3.5,
+        "height_in": 2.7,
+        "dpi": 300,
+        "title": "Temperature vs energy",
+        "x_label": "Temperature (°C)",
+        "y_label": "Energy (kWh)",
+        "point_size": 22,
+        "point_alpha": 0.8,
+        "legend_loc": "upper right"
+      },
+      "chartId": "694bcd5cb3ad4ccfafce07b2dd5ccbed"
+    },
+    {
+      "key": "box-engineering",
+      "name": "V1.1 箱线图 Engineering",
+      "sheet": "分组实验",
+      "spec": {
+        "chart_type": "box",
+        "y_fields": [
+          "测量值"
+        ],
+        "group_field": "组别",
+        "theme_id": "engineering",
+        "width_in": 3.5,
+        "height_in": 2.7,
+        "dpi": 300,
+        "title": "Grouped measurements",
+        "y_label": "Measured value"
+      },
+      "chartId": "4dbc0db9e1da4dc08c0958fdc133da7f"
+    },
+    {
+      "key": "heatmap-nature",
+      "name": "V1.1 热力图 Nature",
+      "sheet": "指标矩阵",
+      "spec": {
+        "chart_type": "heatmap",
+        "x_field": "样本",
+        "y_fields": [
+          "指标A",
+          "指标B",
+          "指标C",
+          "指标D",
+          "指标E",
+          "指标F"
+        ],
+        "theme_id": "nature",
+        "width_in": 4.5,
+        "height_in": 3.6,
+        "dpi": 300,
+        "title": "Indicator matrix",
+        "heatmap_cmap": "viridis",
+        "heatmap_annotate": true
+      },
+      "chartId": "698c1ee111ed4b008c86d36dbc5d2c9c"
+    },
+    {
+      "key": "roc-colorblind",
+      "name": "V1.1 ROC Colorblind",
+      "sheet": "分类评估",
+      "spec": {
+        "chart_type": "roc",
+        "x_field": "真值",
+        "y_fields": [
+          "预测概率"
+        ],
+        "group_field": "模型",
+        "theme_id": "colorblind",
+        "width_in": 3.5,
+        "height_in": 3.2,
+        "dpi": 300,
+        "title": "ROC curves",
+        "legend_loc": "lower right"
+      },
+      "chartId": "c02e52dd789145de986dd28bad970185"
+    },
+    {
+      "key": "multi-2x2",
+      "name": "V1.1 2×2 多面板",
+      "sheet": "月度能耗",
+      "spec": {
+        "chart_type": "multi",
+        "panel_layout": "2x2",
+        "panel_letters": true,
+        "share_axes": false,
+        "theme_id": "cs",
+        "width_in": 7.2,
+        "height_in": 5.2,
+        "dpi": 300,
+        "title": "Multi-panel figure",
+        "legend_loc": "below",
+        "legend_ncol": 3,
+        "panels": [
+          {
+            "chart_type": "bar",
+            "x_field": "月份",
+            "y_fields": [
+              "教学楼"
+            ],
+            "title": "A. Monthly"
+          },
+          {
+            "chart_type": "violin",
+            "y_fields": [
+              "教学楼",
+              "宿舍区",
+              "实验楼"
+            ],
+            "title": "B. Distribution"
+          },
+          {
+            "chart_type": "line",
+            "x_field": "月份",
+            "y_fields": [
+              "宿舍区",
+              "实验楼"
+            ],
+            "title": "C. Trend"
+          },
+          {
+            "chart_type": "correlation",
+            "y_fields": [
+              "教学楼",
+              "宿舍区",
+              "实验楼"
+            ],
+            "title": "D. Correlation"
+          }
+        ]
+      },
+      "chartId": "a06f4dfb3a014ce996258f3aec468024"
+    }
+  ],
+  "extras": [
+    {
+      "key": "violin-engineering",
+      "sheet": "分组实验",
+      "spec": {
+        "chart_type": "violin",
+        "y_fields": [
+          "测量值"
+        ],
+        "group_field": "组别",
+        "theme_id": "engineering",
+        "title": "Violin"
+      },
+      "chartId": "9bbaa780e649405c88a9c7e0d2cefed1"
+    },
+    {
+      "key": "errorbar-academic",
+      "sheet": "分组实验",
+      "spec": {
+        "chart_type": "errorbar",
+        "x_field": "组别",
+        "y_fields": [
+          "测量值"
+        ],
+        "error_type": "ci95",
+        "data_labels": true,
+        "theme_id": "nature",
+        "title": "Error bars"
+      },
+      "chartId": "0b83e01477034049b33da0ac42c3395e"
+    },
+    {
+      "key": "correlation-nature",
+      "sheet": "月度能耗",
+      "spec": {
+        "chart_type": "correlation",
+        "y_fields": [
+          "教学楼",
+          "宿舍区",
+          "实验楼"
+        ],
+        "theme_id": "nature",
+        "title": "Correlation"
+      },
+      "chartId": "5f63f7cd96ce4f6a84ea9c623c2bc46f"
+    },
+    {
+      "key": "pr-colorblind",
+      "sheet": "分类评估",
+      "spec": {
+        "chart_type": "pr",
+        "x_field": "真值",
+        "y_fields": [
+          "预测概率"
+        ],
+        "theme_id": "colorblind",
+        "title": "PR curve"
+      },
+      "chartId": "820c5214dbe7466abdf53125c5d4b090"
+    },
+    {
+      "key": "confusion-engineering",
+      "sheet": "混淆矩阵",
+      "spec": {
+        "chart_type": "confusion",
+        "x_field": "真实类别",
+        "y_fields": [
+          "预测类别"
+        ],
+        "theme_id": "engineering",
+        "title": "Confusion matrix"
+      },
+      "chartId": "6ec5733085a74685acb64af9574de236"
+    },
+    {
+      "key": "survival-biomedical",
+      "sheet": "生存分析",
+      "spec": {
+        "chart_type": "survival",
+        "x_field": "时间",
+        "y_fields": [
+          "事件"
+        ],
+        "group_field": "分组",
+        "theme_id": "biomedical",
+        "title": "Kaplan–Meier"
+      },
+      "chartId": "d8b74f4dea644acdb11c50f23dacf25a"
+    }
+  ]
+}

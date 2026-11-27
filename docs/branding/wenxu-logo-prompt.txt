@@ -1,0 +1,16 @@
+文序 Logo 设计记录
+生成方式：内置 image_gen，2026-11-27。
+产物：frontend/public/branding/wenxu-logo-ai-v1.png
+用途：网站品牌设计候选；尚未替换现有网站Logo。
+格式：透明背景PNG；视觉为矢量风格，不是SVG源文件。
+
+实际生成提示词：
+
+Use case: logo-brand.
+Create ONE finished, original logo lockup for the Chinese software brand 文序 (Wenxu), a refined document and research-visualization workspace. This is a practical website brand asset, not a presentation board.
+Style: exceptionally clean, distinctive, geometric, flat, premium productivity-software identity with the restraint of a polished macOS application. Make it ownable rather than a generic AI spark icon.
+Design: a compact emblem on the left formed from two precisely folded document/ribbon planes, subtly suggesting an open page, ordered lines and a W through thoughtful negative space. Balanced optical weight, confident silhouette, very few shapes, gentle consistent corner rounding. It must remain recognizable at favicon size. The symbol should feel calm, intelligent and meticulously organized.
+Palette: a vivid but sophisticated cobalt blue #2563EB for the emblem, with at most one darker blue #1D4ED8 plane for the fold. Solid colors only. Wordmark in very dark ink #1D1D1F.
+Typography: to the right of the emblem place the exact Chinese text "文序", crisp and perfectly legible, custom-feeling contemporary Chinese sans-serif with balanced medium-to-semibold strokes. A small restrained Latin subline "WENXU" below the Chinese wordmark with generous tracking. Chinese is dominant. Excellent kerning and alignment, harmonious separation between mark and type.
+Composition: single horizontal logo, emblem on left and wordmark on right, centered with comfortable clear space, logo fills most of a wide landscape canvas. Razor sharp vector-like edges. Genuinely transparent background with alpha, no background rectangle.
+Avoid: extra variants, multiple logos, brand guideline sheets, captions, taglines, additional text, 3D, glossy rendering, gradients, shadows, glow, mockups, stationery, watermarks, Apple logos, generic stars, brains or robot symbols. Do not imitate a known logo.

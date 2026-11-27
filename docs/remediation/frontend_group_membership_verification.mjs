@@ -1,0 +1,24 @@
+import {createRequire} from 'node:module';import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),out=root+'/docs/remediation';
+const {chromium}=createRequire(import.meta.url)('../../frontend/node_modules/playwright-core');
+const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+const ctx=await browser.newContext({viewport:{width:1440,height:900},deviceScaleFactor:1});const user='group_UI_'+Date.now(),password='verification-only-password';
+const page=await ctx.newPage();page.setDefaultTimeout(12000);page.on('dialog',d=>d.accept());const result={user,passed:false,errors:[]};page.on('pageerror',e=>result.errors.push(String(e)));
+function assert(c,m){if(!c)throw Error(m);}
+async function api(method,p,data){const r=await ctx.request.fetch('http://127.0.0.1:5189/api/v1'+p,{method,data});if(!r.ok())throw Error(r.status()+': '+await r.text());return (await r.json()).data;}
+async function state(){return page.evaluate(()=>{let v=document.querySelector('.vue-flow').__vueParentComponent;while(!String(v.type.__file).includes('DiagramsView'))v=v.parent;const s=v.setupState;return{dirty:s.dirty,nodes:s.nodes.map(n=>({id:n.id,parentNode:n.parentNode,position:n.position,data:n.data})),graph:s.serializeGraph()};});}
+await api('POST','/auth/register',{username:user,email:user+'@example.test',password});await api('POST','/auth/login',{username:user,password});
+const graph={version:3,coordinate_space:'absolute',theme:'academic',direction:'LR',nodes:[
+ {id:'g1',type:'dl-group',position:{x:0,y:0},data:{nodeType:'group',label:'Group One',width:300,height:220}},
+ {id:'g2',type:'dl-group',position:{x:450,y:0},data:{nodeType:'group',label:'Group Two',width:300,height:220}},
+ {id:'c1',parentId:'g1',type:'dl-process',position:{x:50,y:70},data:{nodeType:'process',label:'Move child',width:168,height:56}},
+ {id:'c2',parentId:'g2',type:'dl-process',position:{x:500,y:70},data:{nodeType:'process',label:'Second child',width:168,height:56}},
+],edges:[]};
+const saved=await api('POST','/diagrams',{name:'Cross group verification',graph_data:graph});
+try{
+ await page.goto('http://127.0.0.1:5189/diagrams',{waitUntil:'networkidle'});await page.waitForTimeout(200);await page.locator('.vue-flow__node[data-id="c1"]').click({position:{x:8,y:8}});const field=page.locator('.right-col .el-form-item').filter({hasText:'所属分组'}).locator('.el-select');await field.click();await page.waitForTimeout(150);await page.locator('.el-select-dropdown:visible .el-select-dropdown__item').filter({hasText:'Group Two'}).click();await page.waitForTimeout(200);let s=await state();assert(s.nodes.find(n=>n.id==='c1').parentNode==='g2','cross-group assignment failed');assert(s.graph.nodes.find(n=>n.id==='c1').parentId==='g2','canonical parent stale');result.afterMove=s;
+ await page.getByRole('button',{name:'保存',exact:true}).click();await page.waitForTimeout(300);let record=await api('GET','/diagrams/'+saved.id);assert(record.graph_data.nodes.find(n=>n.id==='c1').parentId==='g2','saved cross-group parent stale');await page.reload({waitUntil:'networkidle'});await page.waitForTimeout(200);s=await state();assert(s.nodes.find(n=>n.id==='c1').parentNode==='g2','restored cross-group parent stale');
+ await page.locator('.vue-flow__node[data-id="c1"]').click({position:{x:8,y:8}});const currentField=page.locator('.right-col .el-form-item').filter({hasText:'所属分组'}).locator('.el-select');await currentField.hover();await currentField.locator('.el-select__clear').click();await page.waitForTimeout(150);s=await state();assert(!s.nodes.find(n=>n.id==='c1').parentNode,'clear parent did not detach child');const detached=s.graph.nodes.find(n=>n.id==='c1');assert(detached.position.x===record.graph_data.nodes.find(n=>n.id==='c1').position.x,'detach moved child absolute position');result.detached=s;
+ await page.locator('.vue-flow__node[data-id="g2"]').click({position:{x:18,y:15}});await page.locator('.editor-toolbar').first().getByRole('button',{name:'删除',exact:true}).click();s=await state();const ids=new Set(s.nodes.map(n=>n.id));assert(s.nodes.every(n=>!n.parentNode||ids.has(n.parentNode)),'group delete left dangling parent');assert(s.nodes.some(n=>n.id==='c1')&&!s.nodes.some(n=>n.id==='c2'),'deletion removed detached child or left grouped child');result.afterDelete=s;result.passed=true;await page.screenshot({path:out+'/frontend-group-membership-fixed.png'});console.log('PASS group-membership-cross-group-detach-delete');
+}catch(e){result.error=String(e);console.log('FAIL',String(e));await page.screenshot({path:out+'/frontend-group-membership-error.png'}).catch(()=>{});}
+fs.writeFileSync(out+'/frontend-group-membership-verification.json',JSON.stringify(result,null,2));await browser.close();

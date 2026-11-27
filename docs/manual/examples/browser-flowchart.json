@@ -1,0 +1,219 @@
+{
+  "figure_studio": {
+    "title": "论文方法概览",
+    "source_text": "数据采集：从评委提供的实验表格读取原始观测\n特征清洗：保留缺失标记并移除无效行\n模型估计：使用用户选择的字段训练回归模型\n结果输出：生成可下载的系数与诊断图",
+    "modules": [
+      {
+        "id": "module-1",
+        "label": "评委自定义模块",
+        "subtitle": "从评委提供的实验表格读取原始观测",
+        "role": "input",
+        "emphasis": false
+      },
+      {
+        "id": "module-2",
+        "label": "特征清洗",
+        "subtitle": "保留缺失标记并移除无效行",
+        "role": "process",
+        "emphasis": false
+      },
+      {
+        "id": "module-3",
+        "label": "模型估计",
+        "subtitle": "使用用户选择的字段训练回归模型",
+        "role": "model",
+        "emphasis": false
+      },
+      {
+        "id": "module-4",
+        "label": "结果输出",
+        "subtitle": "生成可下载的系数与诊断图",
+        "role": "output",
+        "emphasis": false
+      }
+    ],
+    "relations": [
+      {
+        "id": "relation-1",
+        "source": "module-1",
+        "target": "module-2",
+        "label": ""
+      },
+      {
+        "id": "relation-2",
+        "source": "module-2",
+        "target": "module-3",
+        "label": ""
+      },
+      {
+        "id": "relation-3",
+        "source": "module-3",
+        "target": "module-4",
+        "label": ""
+      }
+    ],
+    "direction": "TB",
+    "palette": "academic",
+    "width_mm": 180,
+    "aspect": 1.7777777777777777,
+    "dpi": 300
+  },
+  "version": 3,
+  "coordinate_space": "absolute",
+  "theme": "academic",
+  "direction": "TB",
+  "nodes": [
+    {
+      "id": "module-1",
+      "type": "dl-input",
+      "position": {
+        "x": 24,
+        "y": 24
+      },
+      "data": {
+        "label": "评委自定义模块",
+        "subtitle": "从评委提供的实验表格读取原始观测",
+        "nodeType": "input",
+        "width": 204,
+        "height": 88,
+        "fontSize": null,
+        "bold": false,
+        "fill": null,
+        "stroke": null,
+        "textColor": null
+      }
+    },
+    {
+      "id": "module-2",
+      "type": "dl-process",
+      "position": {
+        "x": 24,
+        "y": 174
+      },
+      "data": {
+        "label": "特征清洗",
+        "subtitle": "保留缺失标记并移除无效行",
+        "nodeType": "process",
+        "width": 204,
+        "height": 88,
+        "fontSize": null,
+        "bold": false,
+        "fill": null,
+        "stroke": null,
+        "textColor": null
+      }
+    },
+    {
+      "id": "module-3",
+      "type": "dl-model",
+      "position": {
+        "x": 24,
+        "y": 324
+      },
+      "data": {
+        "label": "模型估计",
+        "subtitle": "使用用户选择的字段训练回归模型",
+        "nodeType": "model",
+        "width": 204,
+        "height": 88,
+        "fontSize": null,
+        "bold": false,
+        "fill": null,
+        "stroke": null,
+        "textColor": null
+      }
+    },
+    {
+      "id": "module-4",
+      "type": "dl-output",
+      "position": {
+        "x": 24,
+        "y": 474
+      },
+      "data": {
+        "label": "结果输出",
+        "subtitle": "生成可下载的系数与诊断图",
+        "nodeType": "output",
+        "width": 204,
+        "height": 88,
+        "fontSize": null,
+        "bold": false,
+        "fill": null,
+        "stroke": null,
+        "textColor": null
+      }
+    },
+    {
+      "id": "nmwyrs6mp1",
+      "type": "dl-start",
+      "position": {
+        "x": 276,
+        "y": 45
+      },
+      "data": {
+        "label": "开始",
+        "nodeType": "start",
+        "subtitle": "",
+        "width": 140,
+        "height": 46,
+        "fontSize": null,
+        "bold": false,
+        "fill": null,
+        "stroke": null,
+        "textColor": null
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "relation-1",
+      "source": "module-1",
+      "target": "module-2",
+      "type": "dl",
+      "label": "",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "data": {
+        "arrow": "end",
+        "width": 1.5,
+        "color": null,
+        "dashed": false,
+        "edgeStyle": "orthogonal"
+      }
+    },
+    {
+      "id": "relation-2",
+      "source": "module-2",
+      "target": "module-3",
+      "type": "dl",
+      "label": "",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "data": {
+        "arrow": "end",
+        "width": 1.5,
+        "color": null,
+        "dashed": false,
+        "edgeStyle": "orthogonal"
+      }
+    },
+    {
+      "id": "relation-3",
+      "source": "module-3",
+      "target": "module-4",
+      "type": "dl",
+      "label": "",
+      "sourceHandle": "bottom",
+      "targetHandle": "top",
+      "data": {
+        "arrow": "end",
+        "width": 1.5,
+        "color": null,
+        "dashed": false,
+        "edgeStyle": "orthogonal"
+      }
+    }
+  ],
+  "name": "论文方法概览",
+  "showGrid": true
+}

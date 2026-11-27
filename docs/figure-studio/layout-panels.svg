@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="101.25mm" viewBox="0 0 1400 787.5" font-family='Arial, SimHei, "Microsoft YaHei", sans-serif'>
+    <rect width="1400" height="787.5" fill="#FFFFFF"/>
+    <g transform="translate(305.1682692307693,0) scale(1.0817307692307692)">
+<defs></defs>
+<rect width="730" height="728" fill="#FFFFFF"/>
+<g transform="translate(40,0)">
+<g transform="translate(0,40)"><rect width="310" height="324" rx="9" fill="#ffffff" stroke="#c5ced9" stroke-width="1.2"/><path d="M0,38 H310" stroke="#c5ced9" stroke-width="0.6"/>
+<text x="14" y="25" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="16" font-weight="700" fill="#5B6B7C" opacity="1" text-anchor="start">A</text>
+</g>
+<g transform="translate(340,40)"><rect width="310" height="324" rx="9" fill="#ffffff" stroke="#c5ced9" stroke-width="1.2"/><path d="M0,38 H310" stroke="#c5ced9" stroke-width="0.6"/>
+<text x="14" y="25" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="16" font-weight="700" fill="#5B6B7C" opacity="1" text-anchor="start">B</text>
+</g>
+<g transform="translate(0,364)"><rect width="310" height="324" rx="9" fill="#ffffff" stroke="#c5ced9" stroke-width="1.2"/><path d="M0,38 H310" stroke="#c5ced9" stroke-width="0.6"/>
+<text x="14" y="25" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="16" font-weight="700" fill="#5B6B7C" opacity="1" text-anchor="start">C</text>
+</g>
+<g transform="translate(340,364)"><rect width="310" height="324" rx="9" fill="#ffffff" stroke="#c5ced9" stroke-width="1.2"/><path d="M0,38 H310" stroke="#c5ced9" stroke-width="0.6"/>
+<text x="14" y="25" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="16" font-weight="700" fill="#5B6B7C" opacity="1" text-anchor="start">D</text>
+</g>
+<g transform="translate(40,90)"><polygon points="16,0 230,0 214,100 0,100" fill="#edf3f9" stroke="#3e668c" stroke-width="1.4"/>
+<text x="115" y="45.3784" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 1</text>
+<text x="115" y="67.89840000000001" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved component</text>
+</g>
+<g transform="translate(380,90)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 2</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(40,414)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 3</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(380,414)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#fff2e6" stroke="#c27c40" stroke-width="2.2"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 4</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(40,220)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 5</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(380,220)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 6</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(40,544)"><polygon points="18,0 212,0 230,50 212,100 18,100 0,50" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="35.6368" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 7</text>
+<text x="115" y="58.1568" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved</text>
+<text x="115" y="77.64" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">component</text>
+</g>
+<g transform="translate(380,544)"><polygon points="16,0 230,0 214,100 0,100" fill="#ecf7f4" stroke="#287e79" stroke-width="1.4"/>
+<text x="115" y="45.3784" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="18" font-weight="700" fill="#233247" opacity="1" text-anchor="middle">Module 8</text>
+<text x="115" y="67.89840000000001" font-family="Arial, &quot;SimHei&quot;, &quot;Microsoft YaHei&quot;, &quot;PingFang SC&quot;, &quot;Noto Sans CJK SC&quot;, Arial, sans-serif" font-size="14.76" font-weight="400" fill="#233247" opacity="0.78" text-anchor="middle">Author-approved component</text>
+</g>
+</g></g></svg>
