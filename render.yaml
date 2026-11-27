@@ -13,7 +13,6 @@ services:
     dockerContext: .
     healthCheckPath: /ready
     autoDeployTrigger: commit
-    maxShutdownDelaySeconds: 150
     disk:
       name: wenxu-data
       mountPath: /var/data
