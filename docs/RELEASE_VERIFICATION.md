@@ -52,3 +52,9 @@ npm run build:browser
 使用本机Chrome运行浏览器验收时，在根目录设置指向浏览器版站点的`WEB_URL`后执行`node scripts/browser_acceptance.mjs`。输入样例随源码提供；脚本默认Chrome路径适用于本次Windows环境，其他系统需调整浏览器可执行路径。
 
 公开GitHub源码不是部署成功的证明。服务端运行仍需要实际Python环境、数据库、文件持久化与执行器；静态托管应构建`dist-browser`并正确配置SPA路由回退。
+
+## Render 完整后端适配复核（2026-11-27）
+
+新增Docker/Blueprint、同源Vue托管、运行时迁移、就绪检查、Worker退出等待、Linux PDF中文字体选择及生产模型设置保护；详见[Render方案](RENDER_DEPLOYMENT.md)。后端回归273 passed（271 warnings），类型检查通过，前端构建通过。另用独立数据库及HTTPS ASGI客户端完成8组生产入口闭环，实际Worker生成SVG/PNG/PDF/TIFF，应用生命周期重开后账号、工程和文件可恢复。此为本机隔离验证，不是Render云端持久化验证。
+
+当前仍须审核付费资源计划；只有用户批准后才应用。没有Docker/Render CLI，未声称完成本机镜像构建或CLI校验；Blueprint结构已按官方JSON Schema验证。

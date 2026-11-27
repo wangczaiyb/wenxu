@@ -1,3 +1,4 @@
+import asyncio
 import logging
 import uuid
 from contextlib import asynccontextmanager
@@ -39,6 +40,7 @@ async def lifespan(app: FastAPI):
     yield
     if worker:
         worker.stop()
+        await asyncio.to_thread(worker.join, timeout=settings.chart_render_timeout_seconds + 5)
 
 
 app = FastAPI(title="文序 API", version="1.0.0", lifespan=lifespan)

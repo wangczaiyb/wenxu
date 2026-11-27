@@ -15,6 +15,8 @@ router = APIRouter(prefix="/settings", tags=["settings"])
 
 
 def local_operator(request: Request, user: User = Depends(get_current_user)):
+    if settings.app_env == "production":
+        raise PermissionError_("云端模型配置由管理员通过服务器环境变量设置。")
     try:
         local = ipaddress.ip_address(request.client.host).is_loopback
     except (ValueError, AttributeError):

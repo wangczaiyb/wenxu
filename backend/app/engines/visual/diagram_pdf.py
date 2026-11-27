@@ -10,6 +10,7 @@ import io
 import math
 import heapq
 import re
+import os
 from pathlib import Path
 
 from reportlab.lib.colors import Color, HexColor
@@ -19,7 +20,10 @@ from reportlab.pdfgen import canvas as pdfcanvas
 
 FONT_NAME = "DLCJK"
 FONT_BOLD = "DLCJK-Bold"
-FONT_PATH = Path("C:/Windows/Fonts/simhei.ttf")
+FONT_PATH = next((p for p in [
+    Path(os.environ["DOCULAB_CJK_FONT_PATH"]) if os.environ.get("DOCULAB_CJK_FONT_PATH") else Path("C:/Windows/Fonts/simhei.ttf"),
+    Path("/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc"),
+] if p.is_file()), Path("C:/Windows/Fonts/simhei.ttf"))
 EN_FONT = "DLEnglish"
 EN_BOLD = "DLEnglish-Bold"
 EN_FONT_PATH = next((p for p in [Path('C:/Windows/Fonts/arial.ttf'), Path('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf')] if p.exists()), None)

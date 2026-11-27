@@ -31,7 +31,7 @@ for file in files:
     if re.search(rb"\b(?:ghp_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,})\b",data):problems.append({"path":rel,"kind":"github-credential-pattern"})
     if (file.name==".env" or "/.venv/" in rel or "/node_modules/" in rel or rel.startswith("storage/") or "/runtime/" in rel or rel.endswith(".qoder.site")):
         problems.append({"path":rel,"kind":"excluded-runtime-path"})
-for relative in ["README.md","docs/USER_MANUAL.md","docs/RELEASE_VERIFICATION.md","docs/THIRD_PARTY_NOTICES.md"]:
+for relative in ["README.md","docs/USER_MANUAL.md","docs/RELEASE_VERIFICATION.md","docs/THIRD_PARTY_NOTICES.md","docs/RENDER_DEPLOYMENT.md"]:
     path=ROOT/relative
     for target in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)",path.read_text(encoding="utf-8")):
         if target.startswith(("http://","https://","#","mailto:")):continue

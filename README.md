@@ -6,7 +6,7 @@
 
 ![文序产品首页](docs/manual/images/01-home.png)
 
-[图文使用手册](docs/USER_MANUAL.md) · [安装与部署](docs/DEPLOYMENT.md) · [API文档](docs/API.md) · [发布验证](docs/RELEASE_VERIFICATION.md)
+[图文使用手册](docs/USER_MANUAL.md) · [安装与部署](docs/DEPLOYMENT.md) · [Render完整后端方案](docs/RENDER_DEPLOYMENT.md) · [API文档](docs/API.md) · [发布验证](docs/RELEASE_VERIFICATION.md)
 
 ## 选择运行模式
 
