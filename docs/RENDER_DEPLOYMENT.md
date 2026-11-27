@@ -4,6 +4,12 @@
 
 本文是可执行部署方案。创建 Blueprint 计划不等于服务已上线；须审核计划并确认付费资源后才应用。本次目标工作区为用户确认的 **My Workspace**。
 
+## 本次执行状态
+
+已创建 [wenxu Blueprint 草稿](https://dashboard.render.com/blueprint/exs-dc4oo9lg1s2s73f8te40)，部署文件已推送 GitHub。Render 平台预检当前返回 **`need_payment_info`**，表示工作区需要先配置支付信息；没有成功生成可应用计划，也未创建 Web 服务或磁盘，尚未上线。
+
+接受下述费用后，请由账号持有人在 [Render Billing](https://dashboard.render.com/billing) 配置支付信息，勿把银行卡资料发到聊天中。完成后重新生成资源计划，核对只有本方案的新服务/磁盘，再明确同意应用。不能审批失败的计划，也不能把绑定支付方式等同于同意应用计划。
+
 ## 服务组成
 
 | 项目 | 配置 |
