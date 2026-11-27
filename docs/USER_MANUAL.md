@@ -29,7 +29,7 @@
 在PowerShell中逐行执行：
 
 ```powershell
-git clone https://github.com/wangczaiyb/-.git DocuLab
+git clone https://github.com/wangczaiyb/wenxu.git DocuLab
 cd DocuLab
 py -3.13 -m venv backend/.venv
 .\backend\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt

@@ -44,7 +44,7 @@ AI位图生成仅预留服务接口，尚未接入。规则配图不等于大模
 首次安装，在PowerShell执行：
 
 ```powershell
-git clone https://github.com/wangczaiyb/-.git DocuLab
+git clone https://github.com/wangczaiyb/wenxu.git DocuLab
 cd DocuLab
 py -3.13 -m venv backend/.venv
 .\backend\.venv\Scripts\python.exe -m pip install -r backend/requirements.txt
