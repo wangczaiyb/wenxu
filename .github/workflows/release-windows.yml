@@ -1,0 +1,55 @@
+name: Publish Windows local edition
+
+on:
+  push:
+    tags:
+      - 'v[0-9]*'
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13.12'
+          architecture: x64
+      - name: Build frontend
+        working-directory: frontend
+        run: |
+          npm ci
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run build
+          exit $LASTEXITCODE
+      - name: Build portable Windows package
+        run: |
+          $version = (Get-Content VERSION -Raw).Trim()
+          if ($env:GITHUB_REF_NAME -ne "v$version") { throw 'Tag must match VERSION' }
+          python scripts/build_windows_release.py --version $version --output release
+          exit $LASTEXITCODE
+      - name: Publish installation files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = (Get-Content VERSION -Raw).Trim()
+          $tag = $env:GITHUB_REF_NAME
+          $archive = "release/Wenxu-$version-windows-x64.zip"
+          $checksum = "$archive.sha256"
+          gh release create $tag $archive $checksum --repo $env:GITHUB_REPOSITORY --verify-tag --draft --title "文序 Wenxu $tag — Windows 本地运行版" --notes-file packaging/windows/RELEASE_NOTES.md
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          gh release edit $tag --repo $env:GITHUB_REPOSITORY --draft=false --latest
+          exit $LASTEXITCODE

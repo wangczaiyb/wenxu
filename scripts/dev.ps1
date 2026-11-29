@@ -66,7 +66,7 @@ Write-Host "[INFO] Starting backend at http://127.0.0.1:8000 ..."
 $backendOut = Join-Path $Logs "backend.out.log"
 $backendErr = Join-Path $Logs "backend.err.log"
 $backendProc = Start-Process -FilePath $Python -ArgumentList "-m","uvicorn","app.main:app","--host","127.0.0.1","--port","8000" `
-  -WorkingDirectory $Backend -RedirectStandardOutput $backendOut -RedirectStandardError $backendErr -PassThru
+  -WorkingDirectory $Backend -WindowStyle Hidden -RedirectStandardOutput $backendOut -RedirectStandardError $backendErr -PassThru
 Set-Content -Path (Join-Path $Logs "backend.pid") -Value $backendProc.Id -Encoding ascii
 $health = $null
 for ($i = 0; $i -lt 30; $i++) {
@@ -88,7 +88,7 @@ $frontOut = Join-Path $Logs "frontend.out.log"
 $frontErr = Join-Path $Logs "frontend.err.log"
 $npmCmd = (Get-Command npm.cmd -ErrorAction SilentlyContinue)
 $frontendProc = Start-Process -FilePath $npmCmd.Source -ArgumentList "run","dev","--","--port","5173" `
-  -WorkingDirectory $Frontend -RedirectStandardOutput $frontOut -RedirectStandardError $frontErr -PassThru
+  -WorkingDirectory $Frontend -WindowStyle Hidden -RedirectStandardOutput $frontOut -RedirectStandardError $frontErr -PassThru
 Set-Content -Path (Join-Path $Logs "frontend.pid") -Value $frontendProc.Id -Encoding ascii
 $frontOk = $false
 for ($i = 0; $i -lt 40; $i++) {
